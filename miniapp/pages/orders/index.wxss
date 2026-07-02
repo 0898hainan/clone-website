@@ -1,0 +1,15 @@
+.order-name {
+  color: #4a2f24;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.status {
+  color: #caa56a;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.footer {
+  margin-top: 24rpx;
+}

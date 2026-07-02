@@ -1,0 +1,23 @@
+<view class="page">
+  <view class="section">
+    <view class="title">我的蛋卡</view>
+    <view class="sub">未兑换、已赠送、已兑换、已过期都在这里查看。</view>
+  </view>
+
+  <block wx:for="{{cards}}" wx:key="id">
+    <view class="section card-item">
+      <view class="row">
+        <view>
+          <view class="card-status">{{item.status}}</view>
+          <view class="sub">有效期至 {{item.expiresAt}}</view>
+        </view>
+        <view class="money">¥{{item.amountText}}</view>
+      </view>
+      <view class="secret">
+        <text>卡号：{{item.cardNo}}</text>
+        <text>密码：{{item.password}}</text>
+      </view>
+      <button class="btn-primary" bindtap="goGift">赠送蛋卡</button>
+    </view>
+  </block>
+</view>

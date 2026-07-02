@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/cards/index",
+    "pages/redeem/index",
+    "pages/shop/index",
+    "pages/checkout/index",
+    "pages/mine/index",
+    "pages/my-cards/index",
+    "pages/orders/index",
+    "pages/gift/index",
+    "pages/gift-claim/index",
+    "pages/admin/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "海岛福蛋蛋卡商城",
+    "navigationBarBackgroundColor": "#4A2F24",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#FBF5EB"
+  },
+  "tabBar": {
+    "color": "#8A7467",
+    "selectedColor": "#4A2F24",
+    "backgroundColor": "#FFFAF2",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/shop/index",
+        "text": "商城"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

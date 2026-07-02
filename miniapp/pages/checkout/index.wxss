@@ -1,0 +1,24 @@
+.order-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #eadcca;
+  color: #4a2f24;
+  font-size: 28rpx;
+}
+
+.order-line:last-child {
+  border-bottom: 0;
+}
+
+.pay-options {
+  display: grid;
+  gap: 20rpx;
+  margin-top: 22rpx;
+  color: #4a2f24;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 12rpx;
+}

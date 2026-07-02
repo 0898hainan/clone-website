@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>海岛福蛋蛋卡商城 MVP 原型</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="prototype">
+      <aside class="side">
+        <div class="brand">
+          <div class="brand-mark">福</div>
+          <div>
+            <h1>海岛福蛋蛋卡商城</h1>
+            <p>MVP 页面原型</p>
+          </div>
+        </div>
+        <nav class="page-tabs" aria-label="页面切换">
+          <button class="active" data-screen="home">首页</button>
+          <button data-screen="cards">蛋卡</button>
+          <button data-screen="redeem">兑换</button>
+          <button data-screen="shop">商城</button>
+          <button data-screen="checkout">结算</button>
+          <button data-screen="mine">我的</button>
+          <button data-screen="gift">赠送领取</button>
+          <button data-screen="admin">后台</button>
+        </nav>
+      </aside>
+
+      <section class="phone-wrap" aria-label="小程序手机预览">
+        <div class="phone">
+          <div class="phone-bar">
+            <span>9:41</span>
+            <span>●●●</span>
+          </div>
+
+          <section class="screen active" id="home">
+            <header class="mini-header">
+              <div class="logo-pill">海岛福蛋</div>
+              <button class="ghost">客服</button>
+            </header>
+            <section class="hero">
+              <p class="eyebrow">GIFT CARD & EGG BOX</p>
+              <h2>送一份有温度的蛋卡礼</h2>
+              <p>购买蛋卡后自动生成卡号密码，可自用，也可微信赠送。</p>
+              <div class="hero-actions">
+                <button data-screen="cards">购买蛋卡</button>
+                <button class="light" data-screen="redeem">立即兑换</button>
+              </div>
+            </section>
+            <section class="quick-grid">
+              <button data-screen="cards">
+                <span>蛋卡入口</span>
+                <strong>100 / 200 / 500</strong>
+              </button>
+              <button data-screen="redeem">
+                <span>兑换入口</span>
+                <strong>卡号 + 密码</strong>
+              </button>
+            </section>
+            <section class="product-strip">
+              <div class="product-image"></div>
+              <div>
+                <h3>30枚鸡蛋礼盒</h3>
+                <p>支持蛋卡余额、微信支付、混合支付。</p>
+              </div>
+            </section>
+          </section>
+
+          <section class="screen" id="cards">
+            <header class="mini-title">
+              <button data-screen="home">‹</button>
+              <h2>购买蛋卡</h2>
+            </header>
+            <div class="card-list">
+              <article class="egg-card dark">
+                <span>海岛福蛋蛋卡</span>
+                <strong>¥100</strong>
+                <p>有效期 2 年，可赠送，可兑换蛋卡余额。</p>
+                <button>微信支付购买</button>
+              </article>
+              <article class="egg-card">
+                <span>海岛福蛋蛋卡</span>
+                <strong>¥200</strong>
+                <p>购买多张时自动生成多组卡号和密码。</p>
+                <button>微信支付购买</button>
+              </article>
+              <article class="egg-card">
+                <span>海岛福蛋蛋卡</span>
+                <strong>¥500</strong>
+                <p>蛋卡余额仅限商城消费，不可提现。</p>
+                <button>微信支付购买</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="screen" id="redeem">
+            <header class="mini-title">
+              <button data-screen="home">‹</button>
+              <h2>兑换蛋卡</h2>
+            </header>
+            <section class="balance-panel">
+              <span>当前蛋卡余额</span>
+              <strong>¥268.00</strong>
+            </section>
+            <form class="form">
+              <label>
+                卡号
+                <input value="DK202607010001">
+              </label>
+              <label>
+                密码
+                <input value="A8K2P9Q1">
+              </label>
+              <button type="button">立即兑换</button>
+              <p>已兑换、已过期或已作废时，统一提示：该蛋卡不可用。</p>
+            </form>
+          </section>
+
+          <section class="screen" id="shop">
+            <header class="mini-title">
+              <button data-screen="home">‹</button>
+              <h2>商城</h2>
+            </header>
+            <article class="goods">
+              <div class="goods-img"></div>
+              <div class="goods-copy">
+                <p class="eyebrow">30枚礼盒装</p>
+                <h3>海岛福蛋臻选礼盒</h3>
+                <p>不做库存限制，支持快递配送。</p>
+                <div class="price-row">
+                  <strong>¥128</strong>
+                  <button data-screen="checkout">立即购买</button>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <section class="screen" id="checkout">
+            <header class="mini-title">
+              <button data-screen="shop">‹</button>
+              <h2>确认订单</h2>
+            </header>
+            <section class="address">
+              <strong>收货地址</strong>
+              <p>张先生 138****8888</p>
+              <p>广东省佛山市南海区示例地址</p>
+            </section>
+            <section class="order-box">
+              <div>
+                <span>海岛福蛋臻选礼盒</span>
+                <b>¥128</b>
+              </div>
+              <div>
+                <span>蛋卡余额抵扣</span>
+                <b>-¥100</b>
+              </div>
+              <div>
+                <span>微信支付</span>
+                <b>¥28</b>
+              </div>
+            </section>
+            <button class="pay-btn">提交订单并支付</button>
+          </section>
+
+          <section class="screen" id="mine">
+            <header class="mini-header">
+              <div>
+                <h2>我的</h2>
+                <p>微信用户</p>
+              </div>
+              <button class="ghost">联系客服</button>
+            </header>
+            <section class="balance-panel">
+              <span>蛋卡余额</span>
+              <strong>¥268.00</strong>
+            </section>
+            <div class="mine-grid">
+              <button>余额明细</button>
+              <button>我的蛋卡</button>
+              <button>我的订单</button>
+              <button>收货地址</button>
+            </div>
+            <section class="mini-list">
+              <h3>我的蛋卡</h3>
+              <p>未兑换 2 张 · 已赠送 1 张 · 已兑换 3 张</p>
+              <button data-screen="gift">赠送蛋卡</button>
+            </section>
+          </section>
+
+          <section class="screen" id="gift">
+            <header class="mini-title">
+              <button data-screen="mine">‹</button>
+              <h2>赠送领取</h2>
+            </header>
+            <section class="share-card">
+              <p>来自 李女士 的蛋卡礼</p>
+              <strong>¥200</strong>
+              <span>有效期至 2028-07-01</span>
+              <button>领取并查看卡号密码</button>
+            </section>
+            <section class="secret-card">
+              <div>
+                <span>卡号</span>
+                <button>复制</button>
+              </div>
+              <strong>DK202607010188</strong>
+              <div>
+                <span>密码</span>
+                <button>复制</button>
+              </div>
+              <strong>K7M9X2Q8</strong>
+              <p>蛋卡未兑换前，请妥善保管卡号和密码，泄露后可能被他人兑换。</p>
+            </section>
+          </section>
+
+          <section class="screen" id="admin">
+            <header class="mini-title">
+              <button data-screen="home">‹</button>
+              <h2>后台概览</h2>
+            </header>
+            <section class="admin-grid">
+              <div><span>蛋卡销售</span><strong>¥8,600</strong></div>
+              <div><span>待发货</span><strong>12</strong></div>
+              <div><span>退款中</span><strong>0</strong></div>
+              <div><span>余额流水</span><strong>356</strong></div>
+            </section>
+            <section class="admin-list">
+              <h3>管理功能</h3>
+              <p>品牌素材：上传/更换小程序 Logo、首页主视觉图、分享卡片图。</p>
+              <p>蛋卡商品：面额、售价、上下架</p>
+              <p>蛋卡记录：卡号、状态、购买人、领取/兑换、有效期、作废</p>
+              <p>礼盒商品：名称、商品主图、详情图片、价格、详情、上下架</p>
+              <p>订单：待付款、待发货、待收货、已完成、已取消、退款中、已退款</p>
+            </section>
+            <section class="asset-manager">
+              <h3>图片管理</h3>
+              <div class="upload-row">
+                <div class="upload-preview logo-preview">Logo</div>
+                <div>
+                  <strong>小程序 Logo</strong>
+                  <p>后台上传后，首页、我的页面和分享卡片同步使用。</p>
+                  <button>更换图片</button>
+                </div>
+              </div>
+              <div class="upload-row">
+                <div class="upload-preview product-preview"></div>
+                <div>
+                  <strong>礼盒商品图</strong>
+                  <p>支持商品主图和详情图片上传/更换。</p>
+                  <button>上传图片</button>
+                </div>
+              </div>
+            </section>
+          </section>
+
+          <nav class="tabbar">
+            <button class="active" data-screen="home">首页</button>
+            <button data-screen="shop">商城</button>
+            <button data-screen="mine">我的</button>
+          </nav>
+        </div>
+      </section>
+
+      <aside class="notes">
+        <h2>已确认 MVP 范围</h2>
+        <ul>
+          <li>微信登录后兑换蛋卡，兑换金额进入蛋卡余额。</li>
+          <li>蛋卡只能兑换一次，有效期 2 年，可多张购买和多张赠送。</li>
+          <li>礼盒商品为 30 枚鸡蛋，不做库存管理，快递配送。</li>
+          <li>礼盒支持蛋卡余额、微信支付、混合支付。</li>
+          <li>退款由客户发起，自动退回蛋卡余额。</li>
+          <li>后台同时支持网页后台和小程序管理员页面。</li>
+        </ul>
+      </aside>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

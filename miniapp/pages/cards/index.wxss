@@ -1,0 +1,14 @@
+.egg-card {
+  background: #fffaf2;
+}
+
+.card-name {
+  color: #4a2f24;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.egg-card button {
+  width: 100%;
+  margin-top: 28rpx;
+}

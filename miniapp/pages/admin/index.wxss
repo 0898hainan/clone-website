@@ -1,0 +1,63 @@
+.admin-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+}
+
+.admin-grid view {
+  width: 330rpx;
+  margin-bottom: 20rpx;
+  border: 1rpx solid #eadcca;
+  border-radius: 16rpx;
+  background: #fffaf2;
+  padding: 28rpx;
+}
+
+.admin-grid text {
+  display: block;
+  color: #8a7467;
+  font-size: 24rpx;
+}
+
+.admin-grid strong {
+  display: block;
+  margin-top: 12rpx;
+  color: #4a2f24;
+  font-size: 36rpx;
+}
+
+.admin-row {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 0;
+  border-top: 1rpx solid #eadcca;
+}
+
+.admin-row:first-of-type {
+  border-top: 0;
+}
+
+.preview {
+  flex: 0 0 120rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120rpx;
+  height: 120rpx;
+  margin-right: 22rpx;
+  border-radius: 16rpx;
+  background: #4a2f24;
+  color: #caa56a;
+  font-weight: 700;
+}
+
+.product {
+  background-color: #b98c58;
+}
+
+.admin-title {
+  color: #4a2f24;
+  font-size: 30rpx;
+  font-weight: 700;
+}

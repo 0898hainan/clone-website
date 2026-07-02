@@ -1,0 +1,48 @@
+<view class="page">
+  <view class="section">
+    <view class="title">后台概览</view>
+    <view class="sub">小程序管理员页面骨架；正式版本还会有网页后台。</view>
+  </view>
+
+  <view class="admin-grid">
+    <view>
+      <text>蛋卡销售</text>
+      <strong>¥{{dashboard.cardSalesText}}</strong>
+    </view>
+    <view>
+      <text>待发货</text>
+      <strong>{{dashboard.pendingShipment}}</strong>
+    </view>
+    <view>
+      <text>退款中</text>
+      <strong>{{dashboard.refunding}}</strong>
+    </view>
+    <view>
+      <text>余额流水</text>
+      <strong>{{dashboard.balanceLogCount}}</strong>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="title">图片管理</view>
+    <view class="admin-row">
+      <view class="preview logo">Logo</view>
+      <view>
+        <view class="admin-title">小程序 Logo</view>
+        <view class="sub">后台上传后，首页、我的页面和分享卡片同步使用。</view>
+      </view>
+    </view>
+    <view class="admin-row">
+      <view class="preview product"></view>
+      <view>
+        <view class="admin-title">礼盒商品图</view>
+        <view class="sub">支持商品主图和详情图片上传/更换。</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="title">管理功能</view>
+    <view class="sub">蛋卡商品、蛋卡记录、礼盒商品、订单、退款、余额流水、店铺配置。</view>
+  </view>
+</view>

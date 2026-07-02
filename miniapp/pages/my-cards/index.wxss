@@ -1,0 +1,17 @@
+.card-status {
+  color: #4a2f24;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.secret {
+  display: grid;
+  gap: 10rpx;
+  margin: 24rpx 0;
+  color: #8a7467;
+  font-size: 24rpx;
+}
+
+.card-item button {
+  width: 100%;
+}

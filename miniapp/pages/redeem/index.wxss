@@ -1,0 +1,13 @@
+.balance text {
+  color: #8a7467;
+  font-size: 24rpx;
+}
+
+.form {
+  display: grid;
+  gap: 22rpx;
+}
+
+.form button {
+  width: 100%;
+}

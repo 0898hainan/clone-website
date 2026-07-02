@@ -1,0 +1,19 @@
+<view class="page">
+  <view class="section">
+    <view class="title">购买蛋卡</view>
+    <view class="sub">固定面额，由后台上架。付款成功后自动生成卡号和密码。</view>
+  </view>
+
+  <block wx:for="{{cards}}" wx:key="id">
+    <view class="egg-card section">
+      <view class="row">
+        <view>
+          <view class="card-name">{{item.name}}</view>
+          <view class="sub">有效期 {{item.validity}} · 可赠送</view>
+        </view>
+        <view class="money">¥{{item.priceText}}</view>
+      </view>
+      <button class="btn-primary" data-id="{{item.id}}" bindtap="buyCard">微信支付购买</button>
+    </view>
+  </block>
+</view>

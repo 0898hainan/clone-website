@@ -1,0 +1,22 @@
+<view class="page">
+  <view class="section claim-card">
+    <view class="muted">来自 {{detail.senderNickname}} 的蛋卡礼</view>
+    <view class="money">¥{{amountText}}</view>
+    <view class="sub">有效期至 {{detail.expiresAt}}</view>
+    <button class="btn-primary" bindtap="claim">领取并查看卡号密码</button>
+  </view>
+
+  <view class="section" wx:if="{{claimed}}">
+    <view class="row">
+      <view class="title">卡号</view>
+      <button class="btn-light" data-value="{{detail.cardNo}}" bindtap="copy">复制</button>
+    </view>
+    <view class="secret">{{detail.cardNo}}</view>
+    <view class="row">
+      <view class="title">密码</view>
+      <button class="btn-light" data-value="{{detail.password}}" bindtap="copy">复制</button>
+    </view>
+    <view class="secret">{{detail.password}}</view>
+    <view class="sub">蛋卡未兑换前，请妥善保管卡号和密码，泄露后可能被他人兑换。</view>
+  </view>
+</view>

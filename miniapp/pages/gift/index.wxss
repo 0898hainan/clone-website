@@ -1,0 +1,15 @@
+.share-card {
+  text-align: center;
+  background: linear-gradient(145deg, #4a2f24, #6e4937);
+}
+
+.share-card .money,
+.share-card .sub,
+.share-card .muted {
+  color: #fffaf2;
+}
+
+.share-card button {
+  width: 100%;
+  margin-top: 36rpx;
+}

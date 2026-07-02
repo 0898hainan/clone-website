@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="section">
+    <view class="row">
+      <view class="title">收货地址</view>
+      <button class="btn-light">更换</button>
+    </view>
+    <view class="sub">张先生 138****8888</view>
+    <view class="sub">广东省佛山市南海区示例地址</view>
+  </view>
+
+  <view class="section">
+    <view class="order-line">
+      <text>海岛福蛋臻选礼盒</text>
+      <text>¥128.00</text>
+    </view>
+    <view class="order-line">
+      <text>蛋卡余额抵扣</text>
+      <text>-¥100.00</text>
+    </view>
+    <view class="order-line">
+      <text>微信支付</text>
+      <text>¥28.00</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="title">支付方式</view>
+    <radio-group class="pay-options">
+      <label><radio checked /> 混合支付</label>
+      <label><radio /> 蛋卡余额支付</label>
+      <label><radio /> 微信支付</label>
+    </radio-group>
+  </view>
+
+  <button class="btn-primary submit" bindtap="submitOrder">提交订单并支付</button>
+</view>

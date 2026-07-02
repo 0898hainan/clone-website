@@ -1,0 +1,20 @@
+<view class="page">
+  <view class="section">
+    <view class="title">商城</view>
+    <view class="sub">礼盒商品：鸡蛋 30 枚，快递配送，不做库存管理。</view>
+  </view>
+
+  <block wx:for="{{products}}" wx:key="id">
+    <view class="goods section">
+      <view class="goods-img"></view>
+      <view class="goods-info">
+        <view class="goods-name">{{item.name}}</view>
+        <view class="sub">{{item.spec}} · {{item.desc}}</view>
+        <view class="row">
+          <view class="money">¥{{item.priceText}}</view>
+          <button class="btn-primary" data-id="{{item.id}}" bindtap="goCheckout">立即购买</button>
+        </view>
+      </view>
+    </view>
+  </block>
+</view>

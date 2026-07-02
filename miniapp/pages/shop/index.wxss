@@ -1,0 +1,19 @@
+.goods {
+  overflow: hidden;
+  padding: 0;
+}
+
+.goods-img {
+  height: 360rpx;
+  background-color: #b98c58;
+}
+
+.goods-info {
+  padding: 28rpx;
+}
+
+.goods-name {
+  color: #4a2f24;
+  font-size: 38rpx;
+  font-weight: 700;
+}

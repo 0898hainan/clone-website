@@ -1,0 +1,13 @@
+<view class="page">
+  <view class="section">
+    <view class="title">赠送蛋卡</view>
+    <view class="sub">可一次选择多张蛋卡一起赠送，分享卡片会显示金额、有效期和赠送人昵称。</view>
+  </view>
+
+  <view class="section share-card">
+    <view class="muted">将赠送</view>
+    <view class="money">¥200.00</view>
+    <view class="sub">有效期至 2028-07-01</view>
+    <button class="btn-primary" bindtap="shareGift">生成微信分享卡片</button>
+  </view>
+</view>

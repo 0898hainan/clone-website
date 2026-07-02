@@ -1,0 +1,27 @@
+<view class="page">
+  <view class="section user-card">
+    <view>
+      <view class="title">{{nickname}}</view>
+      <view class="sub">欢迎来到海岛福蛋蛋卡商城</view>
+    </view>
+    <button class="btn-light">联系客服</button>
+  </view>
+
+  <view class="section">
+    <view class="muted">蛋卡余额</view>
+    <view class="money">¥{{balanceText}}</view>
+  </view>
+
+  <view class="mine-grid">
+    <view bindtap="goMyCards">我的蛋卡</view>
+    <view bindtap="goOrders">我的订单</view>
+    <view>余额明细</view>
+    <view>收货地址</view>
+  </view>
+
+  <view class="section" wx:if="{{isAdmin}}">
+    <view class="title">管理员入口</view>
+    <view class="sub">用于管理素材、商品、蛋卡记录、订单和余额流水。</view>
+    <button class="btn-dark" bindtap="goAdmin">进入后台</button>
+  </view>
+</view>
